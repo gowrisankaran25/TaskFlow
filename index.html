@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="TaskFlow to-do list with task management, filters, and local storage.">
+<title>TaskFlow — To-Do List</title><link rel="stylesheet" href="assets/styles.css">
+<script src="assets/app.js" defer></script></head>
+<body><a class="skip" href="#main">Skip to main content</a>
+<header><a class="logo" href="#">Task<span>Flow</span></a><span class="tagline">Make today count.</span></header>
+<main id="main">
+<section class="intro"><p class="eyebrow">YOUR PERSONAL PLANNER</p><h1>Get things <span>done.</span></h1>
+<p>Capture your tasks, keep your focus, and make progress one step at a time.</p></section>
+<section class="panel" aria-labelledby="tasks-heading">
+<div class="panel-head"><div><p class="eyebrow">TASK MANAGER</p><h2 id="tasks-heading">My tasks</h2></div>
+<div class="count" aria-live="polite"><strong id="remaining">0</strong><span>remaining</span></div></div>
+<form id="task-form"><label class="sr-only" for="task-input">Add a new task</label>
+<input id="task-input" maxlength="120" placeholder="What needs to be done?" autocomplete="off" required>
+<button class="add" type="submit">＋ Add task</button></form>
+<div class="toolbar"><div class="filters" role="group" aria-label="Filter tasks">
+<button type="button" data-filter="all" aria-pressed="true" class="selected">All</button>
+<button type="button" data-filter="active" aria-pressed="false">Active</button>
+<button type="button" data-filter="completed" aria-pressed="false">Completed</button></div>
+<button id="clear-completed" class="clear" type="button">Clear completed</button></div>
+<ul id="task-list" aria-label="Your tasks"></ul>
+<div id="empty" class="empty"><span aria-hidden="true">✦</span><strong id="empty-title">Your list is clear.</strong><p id="empty-copy">Add a task above to get started.</p></div>
+<p id="status" class="status" role="status" aria-live="polite"></p>
+</section><p class="privacy">▣ Your tasks are saved in this browser on this device.</p>
+</main><footer>TaskFlow · A client-side JavaScript project</footer></body></html>
