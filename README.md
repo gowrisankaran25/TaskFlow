@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # TaskFlow — JavaScript To-Do List
 
 A responsive client-side task manager demonstrating DOM manipulation, event handling, CRUD, filtering, and `window.localStorage`.
@@ -25,3 +26,6 @@ Key: `taskflow.tasks.v1`. Data stays in this browser profile on this device. Cle
 
 ## Test checklist
 Add task · reload · edit · complete/uncomplete · filter All/Active/Completed · delete · clear completed · submit blank input · keyboard navigation · mobile viewport.
+=======
+# TaskFlow
+>>>>>>> origin/main
